@@ -27,7 +27,7 @@ export default function ProductCard({ plato }) {
 
                 {/* Price + Button */}
                 <div className="flex items-center justify-between mt-2 gap-2">
-                    <span className="text-terracota font-black text-xl">S/ {plato.precio}</span>
+                    <span className="text-terracota font-black text-xl">$ {plato.precio}</span>
                     <button
                         id={`add-${plato.id}`}
                         onClick={() => dispatch({ type: 'ADD', plato })}

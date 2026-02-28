@@ -32,16 +32,16 @@ export default function CheckoutPage() {
                     <p className="font-bold text-madera">Resumen del pago:</p>
                     <div className="flex justify-between text-sm text-madera/70">
                         <span>Total del pedido</span>
-                        <span className="font-bold text-madera">S/ {total}</span>
+                        <span className="font-bold text-madera">$ {total}</span>
                     </div>
                     <div className="flex justify-between text-sm">
                         <span className="text-madera/70">{pagado === 'total' ? 'Monto pagado' : 'Seña abonada (50%)'}</span>
-                        <span className="font-black text-terracota text-lg">S/ {monto}</span>
+                        <span className="font-black text-terracota text-lg">$ {monto}</span>
                     </div>
                     {pagado === 'seña' && (
                         <div className="flex justify-between text-sm text-madera/60 border-t border-crema-dark pt-2 mt-1">
                             <span>Saldo pendiente</span>
-                            <span className="font-bold">S/ {total - monto}</span>
+                            <span className="font-bold">$ {total - monto}</span>
                         </div>
                     )}
                 </div>
@@ -84,13 +84,13 @@ export default function CheckoutPage() {
                                 <p className="font-bold text-madera text-sm">{item.nombre}</p>
                                 <p className="text-madera/50 text-xs">x{item.cantidad}</p>
                             </div>
-                            <p className="font-bold text-terracota">S/ {item.precio * item.cantidad}</p>
+                            <p className="font-bold text-terracota">$ {item.precio * item.cantidad}</p>
                         </div>
                     ))}
                 </div>
                 <div className="px-4 py-3 bg-crema flex justify-between items-center border-t border-crema-dark">
                     <span className="font-bold text-madera">Total</span>
-                    <span className="font-black text-xl text-terracota">S/ {total}</span>
+                    <span className="font-black text-xl text-terracota">$ {total}</span>
                 </div>
             </section>
 
@@ -112,7 +112,7 @@ export default function CheckoutPage() {
                             <div>
                                 <p className="font-black text-madera text-base">Pagar el Total Ahora</p>
                                 <p className="text-madera/60 text-sm mt-0.5">Confirmación inmediata de tu pedido</p>
-                                <p className="font-black text-terracota text-xl mt-1">S/ {total}</p>
+                                <p className="font-black text-terracota text-xl mt-1">$ {total}</p>
                             </div>
                         </div>
                     </button>
@@ -132,8 +132,8 @@ export default function CheckoutPage() {
                                 <p className="font-black text-madera text-base">Pagar Seña (50%) para Reservar</p>
                                 <p className="text-madera/60 text-sm mt-0.5">El saldo se paga al retirar tu pedido</p>
                                 <p className="font-black text-mostaza text-xl mt-1">
-                                    S/ {Math.ceil(total * 0.5)}{' '}
-                                    <span className="text-madera/40 text-sm font-normal">/ S/ {total} total</span>
+                                    $ {Math.ceil(total * 0.5)}{' '}
+                                    <span className="text-madera/40 text-sm font-normal">/ $ {total} total</span>
                                 </p>
                             </div>
                         </div>

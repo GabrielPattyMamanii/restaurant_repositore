@@ -30,7 +30,7 @@ export default function OrdersPage() {
         <div className="space-y-5 pb-10">
             <div>
                 <h1 className="font-black text-2xl text-madera">Pedidos</h1>
-                <p className="text-madera/50 text-sm">{pedidos.length} pedidos · S/ {totalIngresos} recaudados</p>
+                <p className="text-madera/50 text-sm">{pedidos.length} pedidos · $ {totalIngresos} recaudados</p>
             </div>
 
             {/* Summary cards */}
@@ -44,7 +44,7 @@ export default function OrdersPage() {
                     <p className="text-madera/60 text-xs">Con Seña</p>
                 </div>
                 <div className="bg-white rounded-xl shadow-soft p-3 text-center">
-                    <p className="font-black text-madera text-xl">S/ {totalIngresos}</p>
+                    <p className="font-black text-madera text-xl">$ {totalIngresos}</p>
                     <p className="text-madera/60 text-xs">Recaudado</p>
                 </div>
             </div>
@@ -79,7 +79,7 @@ export default function OrdersPage() {
                                 <p className="text-madera/60 text-xs mt-0.5">{pedido.cliente} · {pedido.hora}</p>
                             </div>
                             <div className="text-right">
-                                <p className="font-black text-terracota">S/ {pedido.total}</p>
+                                <p className="font-black text-terracota">$ {pedido.total}</p>
                                 <span className={`text-xs font-bold px-2 py-0.5 rounded-full
                   ${pedido.tipoPago === 'total' ? 'bg-green-100 text-green-700' : 'bg-mostaza/20 text-mostaza-dark'}`}>
                                     {pedido.tipoPago === 'total' ? '💳 Pago Total' : '🤝 Seña 50%'}
@@ -92,7 +92,7 @@ export default function OrdersPage() {
                             {pedido.items.map((item, idx) => (
                                 <div key={idx} className="flex justify-between text-sm">
                                     <span className="text-madera/70">{item.nombre} × {item.cantidad}</span>
-                                    <span className="font-bold text-madera">S/ {item.precio * item.cantidad}</span>
+                                    <span className="font-bold text-madera">$ {item.precio * item.cantidad}</span>
                                 </div>
                             ))}
                         </div>

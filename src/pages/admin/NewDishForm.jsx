@@ -125,7 +125,7 @@ export default function NewDishForm() {
                 {/* Precio + Categoría */}
                 <div className="grid grid-cols-2 gap-3">
                     <div>
-                        <label className="block font-bold text-madera text-sm mb-1.5" htmlFor="precio">Precio (S/)</label>
+                        <label className="block font-bold text-madera text-sm mb-1.5" htmlFor="precio">Precio ($)</label>
                         <input
                             id="precio"
                             name="precio"

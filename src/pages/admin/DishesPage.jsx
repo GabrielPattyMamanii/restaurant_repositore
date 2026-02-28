@@ -65,7 +65,7 @@ export default function DishesPage() {
                                     </span>
                                 )}
                             </div>
-                            <p className="font-black text-terracota text-sm mt-1">S/ {plato.precio}</p>
+                            <p className="font-black text-terracota text-sm mt-1">$ {plato.precio}</p>
                         </div>
                         <div className="flex flex-col gap-1.5 flex-shrink-0">
                             <button

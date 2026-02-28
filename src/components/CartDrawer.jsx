@@ -49,7 +49,7 @@ export default function CartDrawer({ isOpen, onClose }) {
                                 <img src={item.imagen} alt={item.nombre} className="w-14 h-14 object-cover rounded-lg flex-shrink-0" />
                                 <div className="flex-1 min-w-0">
                                     <p className="font-bold text-madera text-sm leading-tight truncate">{item.nombre}</p>
-                                    <p className="text-terracota font-bold text-sm">S/ {item.precio}</p>
+                                    <p className="text-terracota font-bold text-sm">$ {item.precio}</p>
                                 </div>
                                 {/* Quantity controls */}
                                 <div className="flex items-center gap-1">
@@ -77,7 +77,7 @@ export default function CartDrawer({ isOpen, onClose }) {
                     <div className="border-t border-crema-dark px-5 py-5 space-y-3 flex-shrink-0 bg-white">
                         <div className="flex justify-between items-center">
                             <span className="font-bold text-madera/70">Subtotal</span>
-                            <span className="font-black text-xl text-terracota">S/ {total}</span>
+                            <span className="font-black text-xl text-terracota">$ {total}</span>
                         </div>
                         <button
                             id="checkout-btn"
